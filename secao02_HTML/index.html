@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos do HTML5</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Recursos do HTML5</h1>
+        </nav>
+    </header>
+    <article>
+        <div>
+            <h3>Tag Video</h3>
+            <video width="320" height="240" src="assets/cidade.mp4" controls type="video/mp4"></video>
+        </div>
+        <hr>
+        <div>
+            <h3>Tag Audio</h3>
+            <audio src="assets/music.mp3" controls type="audio/mp3"></audio>
+        </div>
+        <hr>
+        <div>
+            <h3>Tag Figure</h3>
+            <figure>
+                <img src="assets/ricefield.jpg" alt="Campo de arroz">
+                <figcaption>Um lindo campo de arroz...</figcaption>
+            </figure>
+        </div>
+        <hr>
+        <div>
+            <h3>tag de Formulario</h3>
+            <form action="">
+                <label for="name">Nome:</label>
+                <input type="text" name="name" required placeholder="Digite seu nome">
+                <label for="email">Email:</label>
+                <input type="email" name="email">
+                <label for="animais">Qual seu animal favorito?</label>
+                <input list="animais" name="animal">
+                <datalist id="animais">
+                    <option value="Cachorro">
+                    <option value="Gato">
+                    <option value="Papagaio">
+                    <option value="Hamster">
+                </datalist>
+                <input type="submit" value="Enviar">
+            </form>
+        </div>
+        <hr>
+        <div>
+            <h3>Atributo content editable</h3>
+            <div contenteditable="true" style="border: 1px solid #000; padding: 10px; width: 300px;">
+                Edite este texto clicando aqui...
+            </div>
+        </div>
+    </article>
+    <details open="open">
+        <summary>Mais Informações</summary>
+        <p>HTML5 trouxe muitos recursos novos para facilitar o desenvolvimento web, incluindo suporte nativo para multimídia, formulários aprimorados e elementos semânticos.</p>
+    </details>
+    <hr>
+    <div>
+        <h3>tag de Progresso</h3>
+        <progress value="70" max="100">70%</progress>
+    </div>
+    <footer>
+        <p>Curso de HTML5 &copy; 2024</p>
+    </footer>
+</body>
+</html>
